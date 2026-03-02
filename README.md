@@ -1,14 +1,8 @@
 # 🙎‍♂️Leandro Alves
 
-**`Desenvolvedor FullStack`**
+**`Developer FullStack`**
 
-Chamo-me Leandro Alves e sou Desenvolvedor Full Stack com forte especialização em back-end e desenho de arquiteturas escaláveis. Trabalho principalmente com Python (FastAPI, Flask) e C# (ASP.NET Core), desenvolvendo APIs RESTful seguras, modulares e orientadas a boas práticas de clean architecture.
-
-Tenho experiência na modelação de bases de dados relacionais (PostgreSQL, MySQL, SQLite), controlo de migrações, autenticação com JWT e implementação de role-based access control (RBAC). No front-end, utilizo TypeScript e React para construção de SPAs performantes, complementando com HTML, CSS e Tailwind CSS para interfaces responsivas e consistentes.
-
-Sou certificado AWS Cloud Practitioner, com foco em qualidade de código, organização em camadas, separação de responsabilidades e integração eficiente entre serviços. Procuro sempre alinhar decisões técnicas com impacto real no produto e escalabilidade a médio e longo prazo.
-
-Em breve iniciarei estudos em Data Science, onde aplicarei conceitos de análise de dados e machine learning em projetos práticos que também serão publicados aqui no GitHub.
+My name is Leandro Alves, and I am a Full Stack Developer with a strong specialization in back-end development and scalable architecture design. I primarily work with Python (FastAPI, Flask) and C# (ASP.NET Core), developing secure, modular RESTful APIs oriented by Clean Architecture best practices.I have experience in relational database modeling (PostgreSQL, MySQL, SQLite), migration control, JWT authentication, and the implementation of Role-Based Access Control (RBAC). On the front-end, I use TypeScript and React to build high-performance SPAs, complemented by HTML, CSS, and Tailwind CSS for responsive and consistent interfaces.I am an AWS Certified Cloud Practitioner, focused on code quality, layered organization, separation of concerns, and efficient service integration. I always strive to align technical decisions with real product impact and mid-to-long-term scalability.Soon, I will begin studies in Data Science, where I will apply data analysis and machine learning concepts to practical projects that will also be published here on GitHub.
 
 <!-- HEADER BADGES -->
 
@@ -28,7 +22,7 @@ Em breve iniciarei estudos em Data Science, onde aplicarei conceitos de análise
 
 ---
 
-## 🤖 Linguagens e Tecnologias
+## 🤖 Languages and Technologies
 
 <img 
     align="left" 
@@ -146,7 +140,7 @@ Em breve iniciarei estudos em Data Science, onde aplicarei conceitos de análise
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="45"/>
 </p>
 
-### 🔹 Bases de Dados
+### 🔹 Databases
 
 <p align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="45"/>
@@ -154,7 +148,7 @@ Em breve iniciarei estudos em Data Science, onde aplicarei conceitos de análise
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="45"/>
 </p>
 
-### 🔹 Ferramentas & Cloud
+### 🔹 Tools & Cloud
 
 <p align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45"/>
