@@ -2,7 +2,15 @@
 
 **`Developer FullStack`**
 
-My name is Leandro Alves, and I am a Full Stack Developer with a strong specialization in back-end development and scalable architecture design. I primarily work with Python (FastAPI, Flask) and C# (ASP.NET Core), developing secure, modular RESTful APIs oriented by Clean Architecture best practices.I have experience in relational database modeling (PostgreSQL, MySQL, SQLite), migration control, JWT authentication, and the implementation of Role-Based Access Control (RBAC). On the front-end, I use TypeScript and React to build high-performance SPAs, complemented by HTML, CSS, and Tailwind CSS for responsive and consistent interfaces.I am an AWS Certified Cloud Practitioner, focused on code quality, layered organization, separation of concerns, and efficient service integration. I always strive to align technical decisions with real product impact and mid-to-long-term scalability.Soon, I will begin studies in Data Science, where I will apply data analysis and machine learning concepts to practical projects that will also be published here on GitHub.
+My name is Leandro Alves, and I am a Full Stack Developer specializing in back-end architecture and scalable systems design. 
+
+I build secure, production-ready APIs using Python (FastAPI, Flask) and C# (ASP.NET Core), structured through Clean Architecture and SOLID principles. On databases, I design relational models in PostgreSQL and MySQL with performance and data integrity as core concerns. I handle authentication, access control (RBAC), and migrations with confidence.
+
+For front-end work, I develop high-performance applications in TypeScript and React, styled with Tailwind CSS for responsive, consistent interfaces.
+
+AWS Certified Cloud Practitioner with demonstrated expertise in code quality, layered organization, separation of concerns, and practical service integration. I prioritize technical decisions that support real product impact and long-term scalability.
+
+My projects showcase end-to-end system design: from API architecture and database optimization to deployment pipelines using Docker and CI/CD automation. All work emphasizes testing practices, maintainability, and professional engineering standards.
 
 <!-- HEADER BADGES -->
 
